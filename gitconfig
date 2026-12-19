@@ -6,3 +6,4 @@
 	prune = true
 [diff]
 	colorMoved = default
+# rev 14 (2026-12-19): adjust helpers (check=90ms, ref=56dd)
