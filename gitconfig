@@ -7,3 +7,4 @@
 [diff]
 	colorMoved = default
 # rev 14 (2026-12-19): adjust helpers (check=90ms, ref=56dd)
+# rev 16 (2026-12-23): extend config (check=179ms, ref=22a7)
