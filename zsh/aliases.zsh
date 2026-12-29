@@ -8,3 +8,4 @@ alias k='kubectl'
 alias dc='docker compose'
 alias gp='git pull --rebase'
 # rev 17 (2026-12-25): polish output (check=122ms, ref=9905)
+BATCH_SIZE_20="${BATCH_SIZE_20:-621}"
